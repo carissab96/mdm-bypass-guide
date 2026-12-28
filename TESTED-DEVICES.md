@@ -16,6 +16,8 @@ This document tracks confirmed successful (and unsuccessful) attempts at MDM byp
 | Model | Year | Chip | MDM Provider | macOS Version | Asahi Version | Contributor | Notes |
 |-------|------|------|--------------|---------------|---------------|-------------|-------|
 | MacBook Air | 2023 | M2 | Mosyle | 15.x | Fedora Asahi Remix (KDE) | @CarissaB | Original guide author |
+| MacBookPro  | 2021 | M1 | Mosyle | 27.x | Fedora Asahi Remix (KDE) | @YouEbr |  |
+| MacBookPro  | 2019 | Intel | Mosyle | 26.x | NA | @YouEbr |  |
 
 ---
 
@@ -64,7 +66,7 @@ We'd like to confirm this works on:
 - [ ] M1 MacBook Air
 - [ ] M1 MacBook Pro 13"
 - [ ] M1 MacBook Pro 14"
-- [ ] M1 MacBook Pro 16"
+- [x] M1 MacBook Pro 16"
 - [x] M2 MacBook Air ✅
 - [ ] M2 MacBook Pro 13"
 - [ ] M2 MacBook Pro 14"
